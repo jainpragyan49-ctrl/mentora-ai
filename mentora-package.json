@@ -1,0 +1,16 @@
+{
+  "name": "mentora-ai-server",
+  "version": "1.0.0",
+  "description": "Mentora.ai live study backend powered by Gemini 2.5 Flash (NCERT, Ratna Sagar, ICSE, ICAI, IB, Banking & College)",
+  "main": "mentora-server.js",
+  "scripts": {
+    "start": "node mentora-server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
